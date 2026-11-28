@@ -92,7 +92,7 @@ Additional calculations include category-specific sales, regional sales, and pro
 
 ### Overall Sales Dashboard
 
-![SuperStore Sales Dashboard](Dashboard.png)
+![SuperStore Sales Dashboard](dashboard.png)
 
 ### Interactive Dashboard – Category Filter
 
